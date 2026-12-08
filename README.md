@@ -8,7 +8,7 @@ Estudiante de desarrollo de software en la Universidad Nacional de Costa Rica, e
 
 - Web interfaces and mobile applications with API integration. / Interfaces web y aplicaciones móviles con integración de APIs.
 - Full-stack solutions backed by relational and NoSQL databases. / Soluciones full stack con bases de datos relacionales y NoSQL.
-- Private applications currently used for field quality control, inventory and operational reporting. / Aplicaciones privadas en uso para control de calidad, inventario y reportes operativos.
+- Applications currently used for field quality control, inventory and operational reporting. / Aplicaciones en uso para control de calidad, inventario y reportes operativos.
 
 ## Technologies | Tecnologías
 
@@ -30,8 +30,9 @@ Estudiante de desarrollo de software en la Universidad Nacional de Costa Rica, e
 ![Docker](https://img.shields.io/badge/Docker-20232A?style=flat&logo=docker&logoColor=2496ED)
 ![Git](https://img.shields.io/badge/Git-20232A?style=flat&logo=git&logoColor=F05032)
 
-## Selected contributions | Contribuciones
+## Selected work | Trabajo seleccionado
 
+- [Inventario móvil La Convicción](https://github.com/MakartzZz/Inventario-Movil-LaConviccion) — delivery inventory and PDF reporting with Flutter and Dart. / Inventario de reparto y reportes PDF con Flutter y Dart.
 - [Stylish](https://github.com/cipriano18/StylishVisual) — frontend and REST API integration with React and Vite. / Frontend e integración de API REST con React y Vite.
 - [EcoRutaCR](https://github.com/cipriano18/EcoRutaCR) — mobile interfaces and gamification with Flutter and Dart. / Interfaces móviles y gamificación con Flutter y Dart.
 
